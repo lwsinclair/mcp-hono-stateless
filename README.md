@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/mhart-mcp-hono-stateless-badge.png)](https://mseep.ai/app/mhart-mcp-hono-stateless)
+
 # Stateless Hono MCP Server
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/mhart/mcp-hono-stateless)
